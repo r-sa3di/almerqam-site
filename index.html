@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المرقم | Almerqam</title>
-<meta name="description" content="نعمل على بناء المرقم، خدمة تساعد الشركات في تخطيط تدريب موظفيها وتصميمه وتنفيذه ومراجعة نتائجه، بالعربية والإنجليزية. We are building Almerqam, a service to help companies plan, build, run and review their employee training, in Arabic and English.">
+<meta name="description" content="المرقم شريككم الخارجي في التدريب والتطوير: إعداد التدريب الإلكتروني للموظفين وإدارته ومتابعة إكماله. Almerqam, your external training and development partner.">
 <link rel="icon" href="logo-icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,12 +15,14 @@
   body { font-family:"IBM Plex Sans Arabic", system-ui, sans-serif; color:var(--navy); background:#fff; line-height:1.8; }
   h1, h2, .brand { font-family:"Tajawal", "IBM Plex Sans Arabic", sans-serif; }
   .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
-  header.wrap { padding:36px 24px 12px; }
+  header.wrap { padding:36px 24px 12px; display:flex; align-items:center; justify-content:space-between; }
+  .lang { color:var(--navy); font-weight:500; padding:10px 0; }
   .brand { display:flex; align-items:center; gap:14px; font-weight:800; font-size:1.5rem; text-decoration:none; color:var(--navy); }
   .brand img { height:46px; width:auto; }
   .brand .en { font-weight:500; color:var(--muted); font-size:1.15rem; padding-top:6px; }
   section { padding:56px 0; }
   .ar h1 { font-size:2.1rem; line-height:1.55; font-weight:700; margin-bottom:22px; }
+  .ar.wrap { padding-top:32px; padding-bottom:48px; }
   .lead { font-size:1.3rem; margin-bottom:20px; }
   p { font-size:1.08rem; margin-bottom:16px; }
   .rule { width:56px; height:4px; background:var(--green); border:0; margin:0 0 24px; }
@@ -28,6 +30,16 @@
   .cta h2 { font-size:1.35rem; margin-bottom:6px; }
   .cta a { color:var(--green); font-weight:500; font-size:1.2rem; text-decoration:none; direction:ltr; unicode-bidi:isolate; }
   .cta a:hover { text-decoration:underline; }
+  .cta p { margin-bottom:18px; }
+  .cta a.btn { display:inline-block; background:#037A44; color:#fff; font-size:1.1rem; padding:10px 24px; border-radius:8px; margin-inline-end:18px; direction:inherit; }
+  .cta a.mail { display:inline-block; color:#037A44; font-size:1.1rem; padding:10px 0; }
+  .services { list-style:none; margin:32px 0 0; }
+  .services li { padding:18px 0; border-top:1px solid var(--grey); }
+  .services h2 { font-size:1.25rem; margin-bottom:2px; }
+  .services p { margin:0; }
+  .sample { margin-top:28px; }
+  .sample a { color:var(--navy); font-weight:500; }
+  a:focus-visible { outline:3px solid var(--navy); outline-offset:3px; }
   .small { color:var(--muted); font-size:.98rem; }
   .small a { color:var(--navy); }
   .en-block { direction:ltr; text-align:left; border-top:1px solid var(--grey); font-family:"IBM Plex Sans Arabic", system-ui, sans-serif; }
@@ -48,30 +60,49 @@
       <img src="logo-wordmark.svg" alt="المرقم">
       <span class="en">Almerqam</span>
     </a>
+    <a class="lang" href="#en" lang="en">English</a>
   </header>
 
   <main>
     <section class="ar wrap">
-      <h1>نعمل على بناء المرقم، خدمة تساعد الشركات في تخطيط تدريب موظفيها وتصميمه وتنفيذه ومراجعة نتائجه، بالعربية والإنجليزية.</h1>
+      <h1>شريككم الخارجي في التدريب والتطوير</h1>
       <hr class="rule">
-      <p>إذا كنتم مسؤولين عن الموارد البشرية أو التدريب في الأردن أو دول الخليج، يسعدنا أن نسمع عن احتياجاتكم التدريبية: ما الذي يحتاج الموظفون إلى إتقانه، وكيف تتحققون من ذلك في العمل؟</p>
+      <p class="lead">يساعد المرقم الشركات في إعداد التدريب الإلكتروني لموظفيها، وإدارته، ومتابعة إكماله.</p>
+      <p>الخدمة مناسبة للشركات التي لديها فريق تدريب صغير، أو ليس لديها فريق مخصص للتدريب. ويمكنكم البدء ببرنامج واحد، مثل تدريب الموظفين الجدد على إجراءات العمل في المصنع.</p>
+      <ul class="services">
+        <li><h2>إعداد الدورات</h2><p>تحويل إجراءات العمل والمواد التي تعتمدونها إلى دورات إلكترونية بالعربية أو الإنجليزية.</p></li>
+        <li><h2>تشغيل التدريب</h2><p>تسجيل الموظفين في دوراتهم، وضبط رسائل التذكير، ومتابعة تقدّمهم.</p></li>
+        <li><h2>التقارير</h2><p>تقرير شهري يبيّن من أكمل التدريب ومتى أكمله، ومن تجاوز موعده.</p></li>
+      </ul>
       <div class="cta">
-        <h2>أخبرونا عن احتياجاتكم التدريبية</h2>
-        <a href="mailto:info@almerqam.com">info@almerqam.com</a>
+        <h2>مكالمة لمدة 15 دقيقة عن تدريب موظفيكم</h2>
+        <p>اكتبوا سطراً عن شركتكم وما تحتاجونه، ويصلكم ردّ للاتفاق على موعد.</p>
+        <a class="btn" href="mailto:info@almerqam.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9%20%D8%B9%D9%86%20%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86">اطلبوا مكالمة</a>
+        <a class="mail" href="mailto:info@almerqam.com">info@almerqam.com</a>
       </div>
-      <p class="small" style="margin-top:28px">أسسها رامي السعدي، مصمم تعليمي ومتخصص في أنظمة إدارة التعلم وبيانات التدريب. ← <a class="ltr" href="https://alsa3di.com/">alsa3di.com</a></p>
+      <p class="sample"><a href="https://learn.almerqam.com/course/info.php?id=14&amp;lang=ar">اطّلعوا على دورة نموذجية</a><br><span class="small">يمكنكم قراءة وصفها دون حساب. بدء الدورة يتطلب حساباً مجانياً.</span></p>
+      <p class="small">أسّس المرقم رامي السعدي، مصمم تعليمي ومتخصص في أنظمة إدارة التعلم وبيانات التدريب. <a class="ltr" href="https://alsa3di.com/">alsa3di.com</a></p>
     </section>
 
-    <section class="en-block" lang="en">
+    <section class="en-block" id="en" lang="en">
       <div class="wrap">
-        <h1>We're building Almerqam, a service to help companies plan, build, run and review their employee training, in Arabic and English.</h1>
+        <h1>Your external training and development partner</h1>
         <hr class="rule">
-        <p>If you look after HR or training in Jordan or the Gulf, we'd like to hear about your training needs. What do your staff need to be able to do, and how do you check it at work?</p>
+        <p class="lead">Almerqam helps companies prepare online training for their employees, run it and track completion.</p>
+        <p>It suits companies that have a small training team, or no dedicated training team. You can start with one programme, such as training new employees on your factory's work procedures.</p>
+        <ul class="services">
+          <li><h2>Course design</h2><p>Your approved procedures and materials, turned into online courses in Arabic or English.</p></li>
+          <li><h2>Running the training</h2><p>Enrolling employees in their courses, setting up reminders and following their progress.</p></li>
+          <li><h2>Reporting</h2><p>A monthly report showing who completed their training and when, and who is overdue.</p></li>
+        </ul>
         <div class="cta">
-          <h2>Tell us about your training needs</h2>
-          <a href="mailto:info@almerqam.com">info@almerqam.com</a>
+          <h2>A 15-minute call about your staff training</h2>
+          <p>Send a line about your company and what you need, and you'll get a reply to agree a time.</p>
+          <a class="btn" href="mailto:info@almerqam.com?subject=Employee%20training%20call">Request a call</a>
+          <a class="mail" href="mailto:info@almerqam.com">info@almerqam.com</a>
         </div>
-        <p class="small" style="margin-top:28px">Founded by Rami Al Sa'di, an instructional designer who works with learning platforms and training data. → <a href="https://alsa3di.com/">alsa3di.com</a></p>
+        <p class="sample"><a href="https://learn.almerqam.com/course/info.php?id=14&amp;lang=en">View a sample course</a><br><span class="small">You can read its description without an account. Taking the course needs a free account.</span></p>
+        <p class="small">Founded by Rami Al Sa'di, an instructional designer who works with learning platforms and training data. <a href="https://alsa3di.com/">alsa3di.com</a></p>
       </div>
     </section>
   </main>
