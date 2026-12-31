@@ -51,6 +51,11 @@
     nextB.hidden=last&&!endL;
     nextB.textContent=endL?T.endLesson:T.next;
     nextB.disabled=!(st.done[s.id]||!s.required);
+    /* open web sample: a lesson opened on its own ends with a contact line instead of the "end" button */
+    if(endL&&!SCORM.connected()){
+      nextB.hidden=true;
+      if(st.done[s.id]&&!main.querySelector(".contact")) main.insertAdjacentHTML("beforeend",'<div class="box note contact">هل تريدون تدريباً مثل هذا لموظفيكم؟ راسلونا على <a href="mailto:info@almerqam.com" dir="ltr">info@almerqam.com</a></div>');
+    }
     hint.textContent=nextB.disabled&&!last?T.finishFirst:"";
     var n=C.screens.filter(function(x){return st.done[x.id]}).length;
     bar.style.width=Math.round(100*n/C.screens.length)+"%";
