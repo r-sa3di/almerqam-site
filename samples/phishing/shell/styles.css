@@ -181,3 +181,10 @@ details.alt{margin:8px 0}details.alt summary{cursor:pointer;font-weight:600}
 
 /* open web sample: neutral notice instead of error colours */
 .status-err{background:#eef3f9;color:#1f3a5f;border-color:#d5dfeb}
+
+/* open web sample: always-visible link back to the main site */
+header{position:sticky;top:0;z-index:20;background:#fff}
+.site-back{margin-inline-start:auto;flex:none;white-space:nowrap;color:#1F3A5F;border:1.5px solid #1F3A5F;border-radius:8px;padding:6px 14px;font-size:.9rem;font-weight:600;text-decoration:none}
+.site-back:hover{background:#1F3A5F;color:#fff}
+.site-back:focus-visible{outline:3px solid #1F3A5F;outline-offset:2px}
+@media (max-width:560px){.site-back{padding:6px 10px;font-size:.82rem}}
